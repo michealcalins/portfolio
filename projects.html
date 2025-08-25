@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #9ECAD6;
+    }
+
+    .head {
+      background-color: #F9F194;
+      color: black;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 30px;
+    }
+
+    #icon1 {
+      color: rgb(10, 10, 10);
+      font-size: 28px;
+      margin-left: auto;
+      transition: 0.3s;
+    }
+
+    #icon1:hover {
+      color: red;
+      background-color: black;
+      border-radius: 10px;
+      padding: 5px;
+    }
+
+    #tag {
+      text-align: center;
+      margin: 30px 0;
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    .projects {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+      padding: 20px;
+    }
+
+    
+    .card {
+      width: 90%;
+      max-width: 800px;
+      background: #F9F194;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: slideDown 0.8s ease forwards;
+    }
+
+    
+    @keyframes slideDown {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card:nth-child(1) {
+      animation-delay: 0.3s;
+    }
+
+    .card:nth-child(2) {
+      animation-delay: 0.6s;
+    }
+
+    .card h2 {
+      text-align: center;
+      margin-bottom: 15px;
+      font-size: 22px;
+      color: #333;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .card h4#pro2 {
+      text-decoration: underline;
+      font-size: 16px;
+      margin-bottom: 8px;
+      text-align: center;
+    }
+
+    .card p {
+      font-size: 15px;
+      line-height: 1.6;
+      text-align: justify;
+    }
+
+    
+    @media (max-width: 768px) {
+      .card {
+        padding: 15px;
+      }
+
+      .card h2 {
+        font-size: 20px;
+      }
+
+      .card h3 {
+        font-size: 16px;
+      }
+
+      .card p {
+        font-size: 14px;
+      }
+    }
+
+    @media (max-width: 425px) {
+      #tag {
+        font-size: 24px;
+      }
+
+      .card {
+        width: 95%;
+      }
+
+      .card h2 {
+        font-size: 18px;
+      }
+
+      .card h3 {
+        font-size: 15px;
+      }
+
+      .card p {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <header class="head">
+      <h1>PROJECTS</h1>
+      <a href="index.html"> <i class="fa-solid fa-house" id="icon1"></i></a>
+    </header>
+
+    <h1 id="tag">PROJECTS</h1>
+
+    <section class="projects">
+     
+      <div class="card">
+        <h2>Project - 1</h2>
+        <h3>Defensive Modeling of Fake News Through Online Social Networks (Python & Machine Learning)</h3>
+        <h4 id="pro2">ABSTRACT</h4>
+        <p>
+          The project “Defensive Modeling of Fake News Through Online Social Networks” aims to address the growing
+          challenge of misinformation spreading across digital platforms. With the rise of social media, fake news can
+          influence public opinion, create confusion, and cause social and political harm. To combat this, the proposed
+          model leverages Python-based machine learning techniques integrated with Natural Language Processing (NLP) to
+          classify news articles as real or fake. Text preprocessing, TF-IDF, and word embeddings are employed for
+          effective feature extraction, while algorithms such as Logistic Regression, Random Forest, and Neural Networks
+          are trained to achieve accurate detection. The system is designed to provide reliable and efficient
+          identification of fake content, thereby serving as a defensive mechanism against misinformation.
+        </p>
+      </div>
+
+     
+      <div class="card">
+        <h2>Project - 2</h2>
+        <h3>Simple Coin Toss Simulator Game (Python)</h3>
+        <h4 id="pro2">ABSTRACT</h4>
+        <p>
+          The project “Simple Coin Toss Simulator Game” is developed using Python to simulate the randomness of a
+          real-world coin toss. The program allows users to virtually flip a coin and outputs whether the result is
+          “Heads” or “Tails.” It makes use of Python’s built-in randomization functions to ensure fairness and
+          unpredictability in outcomes. The simulator provides an interactive and engaging way to understand probability
+          concepts through a simple game. The design is lightweight, user-friendly, and can be extended with additional
+          features such as multiple tosses, score tracking, and probability calculations. This project serves as a
+          practical introduction to Python programming and random number generation.
+        </p>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>

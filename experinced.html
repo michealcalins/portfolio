@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      background-color: #9ECAD6;
+    }
+
+    .head {
+      background-color: #F9F194;
+      color: black;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 30px;
+    }
+
+    #icon1 {
+      color: black;
+      font-size: 28px;
+      margin-left: auto;
+      transition: 0.3s;
+    }
+
+    #icon1:hover {
+      color: red;
+      background-color: black;
+      border-radius: 10px;
+      padding: 5px;
+    }
+
+    #tag {
+      text-align: center;
+      margin: 30px 0;
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    
+    .internships {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+      padding: 20px;
+    }
+
+    
+    .card {
+      width: 90%;
+      max-width: 900px;
+      background: #F9F194;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: slideDown 0.8s ease forwards;
+    }
+
+    @keyframes slideDown {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card:nth-child(1) {
+      animation-delay: 0.3s;
+    }
+
+    .card:nth-child(2) {
+      animation-delay: 0.6s;
+    }
+
+    .card h2 {
+      text-align: center;
+      margin-bottom: 15px;
+      font-size: 22px;
+      color: #333;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .card h4#intern2 {
+      text-decoration: underline;
+      font-size: 16px;
+      margin-bottom: 8px;
+      text-align: center;
+    }
+
+    .card p {
+      font-size: 15px;
+      line-height: 1.6;
+      text-align: justify;
+    }
+
+    
+    @media (max-width: 768px) {
+      .card {
+        padding: 15px;
+      }
+
+      .card h2 {
+        font-size: 20px;
+      }
+
+      .card h3 {
+        font-size: 16px;
+      }
+
+      .card p {
+        font-size: 14px;
+      }
+
+      #tag {
+        font-size: 28px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      #tag {
+        font-size: 24px;
+      }
+
+      .card {
+        width: 95%;
+      }
+
+      .card h2 {
+        font-size: 18px;
+      }
+
+      .card h3 {
+        font-size: 15px;
+      }
+
+      .card p {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <header class="head">
+      <h1>EXPERIENCE</h1>
+      <a href="index.html"> <i class="fa-solid fa-house" id="icon1"></i></a>
+    </header>
+
+    <h1 id="tag">INTERNSHIP</h1>
+
+    <section class="internships">
+      
+      <div class="card">
+        <h2>Internship - 1</h2>
+        <h3>Company Name : Aalayam Science Infotech (Salem) — Python Programming (Certified) — June 2024</h3>
+        <h4 id="intern2">Learned</h4>
+        <p>
+          During this Python programming internship, I worked on developing automation scripts to improve workflow
+          efficiency and reduce manual effort. I contributed to building small applications using Python libraries such
+          as Pandas, NumPy, and Matplotlib for data analysis and visualization. My responsibilities included debugging,
+          testing code, and ensuring program stability. I also gained experience in creating and integrating REST APIs
+          with frontend modules. Additionally, I collaborated with the team using Git for version control and
+          implemented basic machine learning models for data-driven projects. Throughout the internship, I documented my
+          work, prepared reports, and presented progress updates to my mentors. This experience strengthened my
+          problem-solving, coding, and teamwork skills.
+        </p>
+      </div>
+
+      
+      <div class="card">
+        <h2>Internship - 2</h2>
+        <h3>Company Name : Digitech (Salem) — Data Analysis (Certified) — Dec 2024</h3>
+        <h4 id="intern2">Learned</h4>
+        <p>
+          During this data analysis internship, I worked on collecting, cleaning, and organizing large datasets to
+          prepare them for meaningful insights. I used Python libraries such as Pandas, NumPy, and Matplotlib to perform
+          exploratory data analysis and create visualizations. My role included identifying trends, patterns, and
+          anomalies in data to support decision-making. I also contributed to building dashboards and reports for
+          presenting results to the team. Additionally, I collaborated with mentors and team members to solve real-world
+          data challenges and improve analytical workflows. I documented the analysis process and findings regularly,
+          ensuring clarity and transparency. This internship enhanced my skills in problem-solving, data visualization,
+          and analytical thinking.
+        </p>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>
